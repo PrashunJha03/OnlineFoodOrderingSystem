@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Ordering </title>
+</head>
+<body>
+
+    <h2>Online Food Ordering</h2>
+
+    <form action="OrderServlet" method="post">
+
+        Customer Name:
+        <input type="text" name="customerName" required>
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" name="mobileNumber"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        Food Items :
+	    <input type="checkbox" name="foodItems" value="Pizza"> Pizza (Rs 200)
+	    <input type="checkbox" name="foodItems" value="Burger"> Burger (Rs 100)
+	    <input type="checkbox" name="foodItems" value="Chicken"> Chicken (Rs 150)
+	    <input type="checkbox" name="foodItems" value="Biryani"> Biryani (Rs 180)
+        <br><br>
+
+        Quantity :
+        <input type="number" name="quantity" required>
+        <br><br>
+
+        Order Type :
+        <select name="orderType">
+            <option value="DineIn">Dine-In </option>
+            <option value="Takeaway">Takeaway</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Order">
+
+    </form>
+
+    <br>
+    <a href="viewOrders.jsp">View All Orders</a>
+
+</body>
+</html>
